@@ -1,7 +1,7 @@
 ## Spicework Installation
 
 
-Langkah pertama adalah instal aplikasi spicework:
+Langkah-langkah instalasi dan pengaturan spicework:
 
 * **Spicework**
  * Unduh Spiceworks [Spiceworks](http://www.spiceworks.com/downloads)
