@@ -19,4 +19,8 @@ Sebelum kita dapat menggunakan Spiceworks, kita harus terlebih dahulu melakukan 
  3. Jika login berhasil, kita akan langsung dibawa ke halaman dashboard 
  4. Setelah masuk ke halaman setting, pilih Network Scan untuk melakukan pemindaian terhadap jaringan. 
  5. Pemindaian akan berjalan terhadap seluruh perangkat yang ada pada jaringan. 
+
+![](http://i.imgur.com/4gRk91t.png)
+
  6. Setelah scan selesai, Spiceworks akan memisahkan antara yang berhasil (inventoried) dan yang gagal seperti login error (Spiceworks gagal melakukan login sebagai user ke perangkat tujuan) 
+
