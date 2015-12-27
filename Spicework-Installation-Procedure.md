@@ -48,3 +48,7 @@ Seperti beberapa jenis NMS lainnya, Spiceworks juga memiliki plugin yang telah d
   * Setelah berhasil di instal maka akan tampil tampilan berikut
 
 ![](http://i.imgur.com/bE0vR7j.png)
+
+* Berikut adalah interface dari fitur Bandwith Monitor, user dapat melakukan monitoring terhadap 4 device yang terhubung sekaligus.
+
+![](http://i.imgur.com/MH54iUi.png)
